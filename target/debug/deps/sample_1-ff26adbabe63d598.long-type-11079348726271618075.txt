@@ -1,0 +1,1 @@
+<LFS as LockFreeSimulator>::CasDescriptors == Result<<LFS as LockFreeSimulator>::CasDescriptors, Contention>
